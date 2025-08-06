@@ -1,0 +1,33 @@
+# Dependency management
+/vendor/
+composer.phar
+
+
+# Environment specific files
+.env
+.env.backup
+.env.example # If you have sensitive data in .env.example, consider ignoring it or only including non-sensitive defaults.
+
+# IDE and OS specific files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Testing and debugging
+/tests/_output/
+/coverage/
+/phpunit.xml.dist # Only if you customize it and don't want to track changes
+
+# Node.js related files (if applicable for front-end assets)
+/node_modules/
+npm-debug.log
+yarn-error.log
+
+# Other common ignores
+*.log
+*.sql
+*.zip
+*.tar.gz
